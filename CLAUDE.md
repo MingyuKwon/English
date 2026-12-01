@@ -7,6 +7,7 @@
 - GitHub: https://github.com/MingyuKwon/English.git
 - remote 이름: `origin`, 기본 브랜치: `main`
 - 작업 내용은 이 저장소와 동기화한다.
+- Stop hook(`.claude/hooks/auto-sync.sh`)이 응답이 끝날 때마다 변경사항을 자동으로 commit + push 한다. 의미 있는 단위의 작업은 직접 커밋 메시지를 써서 커밋해도 된다.
 
 ## 구조
 
