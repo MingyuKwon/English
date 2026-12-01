@@ -96,10 +96,6 @@
   - I play soccer with my friends in the park every weekend.
 
 ## 읽을 때: 진짜 동사 찾기
-- 설명: 긴 문장은 대부분 **주어(명사 덩어리)가 길어서** 어렵다. 진짜 동사를 찾으면 그 앞까지가 주어라는 경계가 생기고 뼈대가 보인다. 아래 표지가 붙은 동사는 진짜 동사가 아니라 명사를 꾸미는 말이다.
-  - `who / which / that` 뒤의 동사: the man **who lives** next door
-  - `to + 동사`: a decision **to leave**
-  - 명사를 꾸미는 `-ing / -ed`: the girl **sitting** there, a car **made** in Korea
+- 설명: 긴 문장은 진짜 동사를 찾으면 주어와 나머지가 나뉜다. 자세한 요령은 [긴 문장에서 진짜 동사 찾기](../reading/finding-the-verb.md) 참고.
 - 예문:
-  - The man who lives next door to my parents **is** a doctor.
-  - → 진짜 동사는 `is`. 주어는 `The man ~ parents` 전체. 뼈대: **The man is a doctor.**
+  - The man who lives next door to my parents **is** a doctor. → 뼈대: **The man is a doctor.**

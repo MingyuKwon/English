@@ -10,6 +10,7 @@
 | `vocabulary/` | 주제별 단어 정리 |
 | `grammar/` | 문법 주제별 정리 |
 | `expressions/` | 관용구, 구동사, 자주 쓰는 표현 |
+| `reading/` | 문장을 쪼개서 읽는 요령 (해석 방법) |
 | `quiz/history/` | 날짜별 퀴즈 결과 |
 | `quiz/wrong-answers.md` | 오답 노트 (다음 퀴즈에서 다시 출제) |
 | `.claude/skills/quiz/` | 퀴즈 스킬 |

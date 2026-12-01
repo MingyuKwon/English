@@ -11,7 +11,7 @@
 
 ## 구조
 
-- 기본 지식은 주제별 폴더(`vocabulary/`, `grammar/`, `expressions/`)에 마크다운으로 정리한다. 형식은 각 폴더의 `README.md` 를 따른다.
+- 기본 지식은 주제별 폴더(`vocabulary/`, `grammar/`, `expressions/`, `reading/`)에 마크다운으로 정리한다. 형식은 각 폴더의 `README.md` 를 따른다.
 - 폴더에 파일을 추가·수정·삭제하면 **그 파일이 속한 폴더의 `README.md` 목차도 같이 갱신**한다. 목차는 `| [파일](파일) | 내용 요약 |` 표 형식이다.
 - 퀴즈는 `/quiz` 스킬(`.claude/skills/quiz/SKILL.md`)로 진행하며, 노트에 있는 내용에서만 출제한다.
 - 퀴즈 결과는 `quiz/history/YYYY-MM-DD.md`, 오답은 `quiz/wrong-answers.md` 에 기록한다.
