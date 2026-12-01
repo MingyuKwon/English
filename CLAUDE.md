@@ -7,3 +7,9 @@
 - GitHub: https://github.com/MingyuKwon/English.git
 - remote 이름: `origin`, 기본 브랜치: `main`
 - 작업 내용은 이 저장소와 동기화한다.
+
+## 구조
+
+- 기본 지식은 주제별 폴더(`vocabulary/`, `grammar/`, `expressions/`)에 마크다운으로 정리한다. 형식은 각 폴더의 `README.md` 를 따른다.
+- 퀴즈는 `/quiz` 스킬(`.claude/skills/quiz/SKILL.md`)로 진행하며, 노트에 있는 내용에서만 출제한다.
+- 퀴즈 결과는 `quiz/history/YYYY-MM-DD.md`, 오답은 `quiz/wrong-answers.md` 에 기록한다.
