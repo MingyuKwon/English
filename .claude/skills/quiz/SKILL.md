@@ -16,7 +16,7 @@ description: 정리해 둔 마크다운 노트(vocabulary, grammar, expressions,
 ## 진행 순서
 
 1. **출제 범위 읽기**
-   - `vocabulary/`, `grammar/`, `expressions/`, `reading/` 의 노트 파일(각 폴더의 README.md 제외)과 `quiz/wrong-answers.md` 를 읽는다.
+   - `vocabulary/`, `grammar/`, `expressions/`, `reading/` 의 노트 파일(하위 폴더 포함, 각 폴더의 README.md 제외)과 `quiz/wrong-answers.md` 를 읽는다.
    - 노트가 하나도 없으면 퀴즈를 내지 말고, 먼저 노트를 정리하자고 안내한 뒤 끝낸다.
 
 2. **문제 고르기**

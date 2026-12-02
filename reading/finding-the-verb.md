@@ -1,7 +1,7 @@
 # 긴 문장에서 진짜 동사 찾기
 
 > 긴 문장이 어려운 건 대부분 **주어(명사 덩어리)가 길어서**다. 진짜 동사를 찾으면 그 앞까지가 주어라는 경계가 생기고 뼈대가 보인다.
-> 관련 문법: [기본 문장 구조](../grammar/sentence-structure.md), [관계사·의문사·that 구분](../grammar/relative-clauses.md), [도치와 강조](../grammar/inversion-emphasis.md)
+> 관련 문법: [뼈대: 주어 + 동사](../grammar/0-core/s-v-skeleton.md), [관계사·의문사·that 구분](../grammar/4-modifiers/relative-clauses.md), [도치와 강조](../grammar/5-linking/inversion-emphasis.md)
 
 ## 1단계: 맨 앞이 주어인지 확인
 - 요령: 문장이 주어가 아닌 말로 시작하면 도치·강조를 먼저 의심한다.
@@ -9,7 +9,7 @@
   - 장소·방향(On the hill, Here ...) → 뒤가 `동사 + 주어`
   - Had / Should / Were + 주어 ..., → if 생략
   - It is/was ~ that → 강조 틀
-  - 자세한 규칙: [도치와 강조](../grammar/inversion-emphasis.md)
+  - 자세한 규칙: [도치와 강조](../grammar/5-linking/inversion-emphasis.md)
 - 예문:
   - **Never have I** seen such a thing. → 주어 I, 동사 have seen
 
